@@ -17,10 +17,15 @@
 <section class="hero">
 <div class="eyebrow">UM NOVO OLHAR PARA A VIDA A DOIS</div>
 <h1>Vocês ainda namoram <span class="pink">ou só moram juntos?</span></h1>
-<p><strong>Nunca deixe de namorar mesmo depois de casar.</strong><br>Descubra como anda a conexão de vocês e o que pode mudar na rotina a dois.</p>
+<p>Descubra como anda a conexão de vocês e o que pode mudar na rotina a dois.</p>
 <div class="actions"><a class="btn" href="#quiz">Fazer o quiz gratuito</a><a class="btn outline" href="#demo">Conhecer o LOVE</a></div>
 <p class="micro">Uma experiência de reflexão para casais. Gratuita.</p>
 </section>
+<div class="photo-strip" aria-label="Três casais em momentos de carinho">
+<img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=85" alt="Casal jovem em um abraço carinhoso" loading="lazy">
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=85" alt="Casal compartilhando um momento de carinho" loading="lazy">
+<img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=85" alt="Casal sorrindo junto" loading="lazy">
+</div>
 <section id="demo" class="center">
 <div class="eyebrow">POUCOS SEGUNDOS NO APP. MAIS MOMENTOS A DOIS.</div>
 <h2 class="section-title">Um pequeno momento pode mudar o dia de vocês.</h2>
@@ -50,7 +55,7 @@
 <footer><a class="logo" href="#top">love.</a><p>Projeto para casais adultos. Atividades voluntárias. A demonstração não conecta aparelhos.</p><a href="quiz.html">Fazer o quiz</a></footer>
 </main>
 <script>
-const screens=[['Um beijo. Trinta segundos.','Às vezes, a conexão começa em um gesto simples.'],['Um abraço sem pressa.','Um intervalo na rotina que pertence só a vocês.'],['Hoje é dia de namorar.','Mais presença. Mais carinho. Mais momentos a dois.']];
+const screens=[['Dê um beijo nela agora.','Um beijo de pelo menos 30 segundos, hein. Não é selinho, não!'],['Agora, um abraço sem pressa.','Daqueles que fazem o mundo esperar um pouquinho.'],['Olhem nos olhos por 20 segundos.','Às vezes, estar presente é o gesto mais íntimo.']];
 let step=0;document.querySelector('#moment').addEventListener('click',()=>{step=(step+1)%screens.length;const s=screens[step];document.querySelector('#demo-content').innerHTML='<div class="heart">♡</div><h3>'+s[0]+'</h3><p>'+s[1]+'</p>';});
-document.querySelector('#waitlist').addEventListener('submit',e=>{e.preventDefault();document.querySelector('#form-status').textContent='O formulário ainda não está conectado. Seus dados não foram enviados nem armazenados. Voltaremos a ativá-lo quando o destino seguro do cadastro estiver configurado.';});
+document.querySelector('#waitlist').addEventListener('submit',e=>{e.preventDefault();document.querySelector('#form-status').textContent='Cadastro temporariamente indisponível. Nenhum dado foi enviado ou armazenado. A lista será ativada quando a conexão segura estiver pronta.';});
 </script></body></html>

@@ -55,7 +55,7 @@
 <footer><a class="logo" href="#top">love.</a><p>Projeto para casais adultos. Atividades voluntárias. A demonstração não conecta aparelhos.</p><a href="quiz.html">Fazer o quiz</a></footer>
 </main>
 <script>
-const screens=[['Dê um beijo nela agora.','Um beijo de pelo menos 30 segundos, hein. Não é selinho, não!'],['Agora, um abraço sem pressa.','Daqueles que fazem o mundo esperar um pouquinho.'],['Olhem nos olhos por 20 segundos.','Às vezes, estar presente é o gesto mais íntimo.']];
+const screens=[['Dê um beijo nela agora.','Um beijo de pelo menos 30 segundos. Não é selinho, hein!'],['Puxe seu amor para um abraço demorado.','Aquele abraço apertado, com carinho e sem pressa.'],['Faça um cafuné nele(a).','Passe a mão pelo cabelo e aproveite esse carinho.'],['Aproxime-se e dê um beijo no pescoço.','Um gesto de carinho, se os dois estiverem a fim.'],['Segure as mãos e faça um carinho.','Às vezes, o toque diz muito sem precisar de palavras.']];
 let step=0;document.querySelector('#moment').addEventListener('click',()=>{step=(step+1)%screens.length;const s=screens[step];document.querySelector('#demo-content').innerHTML='<div class="heart">♡</div><h3>'+s[0]+'</h3><p>'+s[1]+'</p>';});
 document.querySelector('#waitlist').addEventListener('submit',e=>{e.preventDefault();document.querySelector('#form-status').textContent='Cadastro temporariamente indisponível. Nenhum dado foi enviado ou armazenado. A lista será ativada quando a conexão segura estiver pronta.';});
 </script></body></html>
